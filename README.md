@@ -6,3 +6,4 @@
 ## Objective:
 ### Build a single responsive HTML page for a fake news site called **The Funyon** — a lighthearted nod to *The Onion*. 
 ### The goal is to practice *mobile-first responsive design* by writing base CSS for small screens and progressively enhancing the layout with at least *three media queries* for larger screens.  Each breakpoint should make clearly visible layout or structural changes (not just color changes). This project demonstrates your ability to plan and adapt designs for multiple devices and prepares you for publishing your work using Git and Netlify.
+## GitHub Repo URL: https://github.com/jouster-prime/The-Funyon
